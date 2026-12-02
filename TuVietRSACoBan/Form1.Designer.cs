@@ -47,6 +47,7 @@
 			btn_xemkhoa = new Button();
 			btn_lamtrongo = new Button();
 			groupBox1 = new GroupBox();
+			btn_xacminhchuky = new Button();
 			btn_taokhoangaunhien = new Button();
 			btn_ky = new Button();
 			txt_nnk = new TextBox();
@@ -69,7 +70,6 @@
 			label15 = new Label();
 			label16 = new Label();
 			txt_chukynguoigui = new TextBox();
-			btn_xacminhchuky = new Button();
 			groupBox1.SuspendLayout();
 			groupBox2.SuspendLayout();
 			SuspendLayout();
@@ -261,6 +261,16 @@
 			groupBox1.TabStop = false;
 			groupBox1.Text = "Các nút chức năng";
 			// 
+			// btn_xacminhchuky
+			// 
+			btn_xacminhchuky.Location = new Point(22, 202);
+			btn_xacminhchuky.Name = "btn_xacminhchuky";
+			btn_xacminhchuky.Size = new Size(105, 30);
+			btn_xacminhchuky.TabIndex = 44;
+			btn_xacminhchuky.Text = "Xác minh";
+			btn_xacminhchuky.UseVisualStyleBackColor = true;
+			btn_xacminhchuky.Click += btn_xacminhchuky_Click;
+			// 
 			// btn_taokhoangaunhien
 			// 
 			btn_taokhoangaunhien.Location = new Point(22, 70);
@@ -426,7 +436,8 @@
 			// 
 			txt_chukycuaban.Location = new Point(172, 529);
 			txt_chukycuaban.Name = "txt_chukycuaban";
-			txt_chukycuaban.Size = new Size(506, 27);
+			txt_chukycuaban.ReadOnly = true;
+			txt_chukycuaban.Size = new Size(540, 27);
 			txt_chukycuaban.TabIndex = 41;
 			// 
 			// label15
@@ -453,16 +464,6 @@
 			txt_chukynguoigui.Name = "txt_chukynguoigui";
 			txt_chukynguoigui.Size = new Size(506, 27);
 			txt_chukynguoigui.TabIndex = 43;
-			// 
-			// btn_xacminhchuky
-			// 
-			btn_xacminhchuky.Location = new Point(22, 202);
-			btn_xacminhchuky.Name = "btn_xacminhchuky";
-			btn_xacminhchuky.Size = new Size(105, 30);
-			btn_xacminhchuky.TabIndex = 44;
-			btn_xacminhchuky.Text = "Xác minh";
-			btn_xacminhchuky.UseVisualStyleBackColor = true;
-			btn_xacminhchuky.Click += btn_xacminhchuky_Click;
 			// 
 			// Form1
 			// 
