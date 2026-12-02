@@ -2,7 +2,7 @@
 
 - Dùng BigInterger (số lớn) và thuật toán tìm số nguyên tố lớn Miller Rabin để sinh số nguyên tố ngẫu nhiên 1 cách nhanh chóng 
 
-![demo ảnh](img/demo-rsa.png)
+![demo ảnh](img/demo-rsa-moi.png)
 
 ## Tác giả
 **Nguyễn Trường Chinh (NTC++)**<br>

@@ -1,3 +1,5 @@
+using System.Numerics;
+
 namespace TuVietRSACoBan
 {
 	public partial class Form1 : Form {
@@ -169,6 +171,47 @@ namespace TuVietRSACoBan
 				MessageBoxButtons.OK,
 				MessageBoxIcon.Information
 			);
+		}
+
+		private void btn_mahoacuanguoikhac_Click(object sender, EventArgs e) {
+			if (txt_enk.Text == "" || txt_nnk.Text == "") {
+				MessageBox.Show(
+					"Vui lòng nhập đủ E và N (khóa người muốn mã hóa thông tin)",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Warning
+				);
+				return;
+			}
+			if (!BigInteger.TryParse(txt_enk.Text, out BigInteger Enk) 
+				|| !BigInteger.TryParse(txt_nnk.Text, out BigInteger Nnk)) {
+				MessageBox.Show(
+					"E và N phải là số nguyên",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Warning
+				);
+				return;
+			}
+			if (Enk <= 1 || Nnk <= 1 || Enk >= Nnk) {
+				MessageBox.Show(
+					"E và N không hợp lệ (cần 1 < E < N)",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Warning
+				);
+				return;
+			}
+			if (txt_banrocuaminh.Text == "") {
+				MessageBox.Show(
+					"Vui lòng nhập thông tin muốn mã hóa",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Warning
+				);
+				return;
+			}
+			txt_banmanguoikhac.Text = rsa.MaHoaCuaNguoiKhac(txt_banrocuaminh.Text, Enk, Nnk);
 		}
 	}
 }

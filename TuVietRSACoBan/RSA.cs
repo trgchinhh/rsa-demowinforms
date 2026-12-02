@@ -9,7 +9,13 @@ using System.Threading.Tasks;
 namespace TuVietRSACoBan {
 	internal class RSA {
 		public BigInteger P, Q, N, Phi, E, D;
+		public BigInteger Enk, Nnk;
 		private Random random = new Random();
+
+		public void DatKhoaCongKhai(BigInteger enk, BigInteger nnk) {
+			this.Enk = enk;
+			this.Nnk = nnk;
+		}
 
 		public void TaoKhoaNgauNhien() {
 			this.P = 0;
@@ -139,6 +145,14 @@ namespace TuVietRSACoBan {
 			List<string> danhsachchu = new List<string>();
 			foreach(char c in banro) {
 				danhsachchu.Add(LuyThua(c, E, N).ToString());
+			}
+			return string.Join(" ", danhsachchu);
+		}
+
+		public string MaHoaCuaNguoiKhac(string banro, BigInteger e, BigInteger n) {
+			List<string> danhsachchu = new List<string>();
+			foreach (char c in banro) {
+				danhsachchu.Add(LuyThua(c, e, n).ToString());
 			}
 			return string.Join(" ", danhsachchu);
 		}
