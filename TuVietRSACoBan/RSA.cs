@@ -21,16 +21,41 @@ namespace TuVietRSACoBan {
 			this.P = 0;
 			this.Q = 0;
 			while (!KtraSNT_MillerRabin(this.P)) {
-				this.P = random.NextInt64(100000, 10000000000);
+				this.P = random.NextInt64(100000, 10000000000000000);
 			}
 			while (!KtraSNT_MillerRabin(this.Q)) {
-				this.Q = random.NextInt64(100000, 10000000000);
+				this.Q = random.NextInt64(100000, 10000000000000000);
 				if(this.Q == this.P) {
 					this.Q = 0;
 					continue;
 				}
 			}
 			this.TaoKhoa(this.P, this.Q);
+		}
+
+		public string KyTen(string banro) {
+			List<string> danhsachchu = new List<string>();
+			foreach(char c in banro) {
+				danhsachchu.Add(LuyThua(c, this.D, this.N).ToString());
+			}
+			return string.Join(" ", danhsachchu);
+		}
+
+		public bool XacMinhChuKy(string banro, string chuky, BigInteger e, BigInteger n) {
+			string[] danhsachtach = chuky.Split(new char[] { ' ' }, StringSplitOptions.RemoveEmptyEntries);
+			if(danhsachtach.Length != banro.Length) {
+				return false;
+			}
+			for(int i = 0; i < danhsachtach.Length; i++) {
+				BigInteger s;
+				if (!BigInteger.TryParse(danhsachtach[i], out s)) {
+					return false;
+				}
+				if(LuyThua(s, this.E, this.N) != banro[i]) {
+					return false;
+				}
+			}
+			return true;
 		}
 
 		//public bool LaSoNguyenTo(BigInteger x) {

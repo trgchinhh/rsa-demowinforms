@@ -220,5 +220,82 @@ namespace TuVietRSACoBan
 			txt_banmanguoikhac.Text = "";
 			txt_banrocuaminh.Text = "";
 		}
+
+		private void btn_ky_Click(object sender, EventArgs e) {
+			if (!dataokhoa) {
+				MessageBox.Show(
+					"Vui lòng tạo khóa trước khi ký",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Warning
+				);
+				return;
+			}
+			if (txt_banrocuaminh.Text == "") {
+				MessageBox.Show(
+					"Vui lòng nhập nội dung cần ký",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Warning
+				);
+				return;
+			}
+			txt_chukycuaban.Text = rsa.KyTen(txt_banrocuaminh.Text);
+		}
+
+		private void btn_xacminhchuky_Click(object sender, EventArgs e) {
+			if (txt_enk.Text == "" || txt_nnk.Text == "") {
+				MessageBox.Show(
+					"Vui lòng nhập đủ E và N (khóa người muốn mã hóa thông tin)",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Warning
+				);
+				return;
+			}
+			if (!BigInteger.TryParse(txt_enk.Text, out BigInteger Enk)
+				|| !BigInteger.TryParse(txt_nnk.Text, out BigInteger Nnk)) {
+				MessageBox.Show(
+					"E và N phải là số nguyên",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Warning
+				);
+				return;
+			}
+			if (Enk <= 1 || Nnk <= 1 || Enk >= Nnk) {
+				MessageBox.Show(
+					"E và N không hợp lệ (cần 1 < E < N)",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Warning
+				);
+				return;
+			}
+			if (txt_banro.Text == "" || txt_chukynguoigui.Text == "") {
+				MessageBox.Show(
+					"Vui lòng giải mã ra bản rõ và nhập chữ ký người gửi",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Warning
+				);
+				return;
+			}
+			if (rsa.XacMinhChuKy(txt_banro.Text, txt_chukynguoigui.Text, Enk, Nnk)) {
+				MessageBox.Show(
+					"Chữ ký hợp lệ",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Information
+				);
+			} else {
+				MessageBox.Show(
+					"Chữ ký không hợp lệ",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Warning
+				);
+			}
+		}
 	}
 }
