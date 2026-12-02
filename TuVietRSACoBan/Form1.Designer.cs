@@ -37,8 +37,6 @@
 			txt_n = new TextBox();
 			txt_e = new TextBox();
 			txt_d = new TextBox();
-			txt_banro = new TextBox();
-			txt_banma = new TextBox();
 			label6 = new Label();
 			label7 = new Label();
 			btn_taokhoa = new Button();
@@ -56,13 +54,16 @@
 			label10 = new Label();
 			panel1 = new Panel();
 			groupBox2 = new GroupBox();
-			btn_mahoacuanguoikhac = new Button();
 			label11 = new Label();
 			txt_banmanguoikhac = new TextBox();
 			label12 = new Label();
 			txt_banrocuaminh = new TextBox();
 			label13 = new Label();
 			label14 = new Label();
+			txt_banro = new TextBox();
+			txt_banma = new TextBox();
+			btn_lamtrongonguoikhac = new Button();
+			btn_mahoacuanguoikhac = new Button();
 			groupBox1.SuspendLayout();
 			groupBox2.SuspendLayout();
 			SuspendLayout();
@@ -150,26 +151,10 @@
 			txt_d.Size = new Size(180, 27);
 			txt_d.TabIndex = 9;
 			// 
-			// txt_banro
-			// 
-			txt_banro.Location = new Point(286, 105);
-			txt_banro.Multiline = true;
-			txt_banro.Name = "txt_banro";
-			txt_banro.Size = new Size(274, 66);
-			txt_banro.TabIndex = 10;
-			// 
-			// txt_banma
-			// 
-			txt_banma.Location = new Point(286, 229);
-			txt_banma.Multiline = true;
-			txt_banma.Name = "txt_banma";
-			txt_banma.Size = new Size(274, 69);
-			txt_banma.TabIndex = 11;
-			// 
 			// label6
 			// 
 			label6.AutoSize = true;
-			label6.Location = new Point(286, 82);
+			label6.Location = new Point(286, 75);
 			label6.Name = "label6";
 			label6.Size = new Size(52, 20);
 			label6.TabIndex = 12;
@@ -178,7 +163,7 @@
 			// label7
 			// 
 			label7.AutoSize = true;
-			label7.Location = new Point(286, 206);
+			label7.Location = new Point(286, 204);
 			label7.Name = "label7";
 			label7.Size = new Size(59, 20);
 			label7.TabIndex = 13;
@@ -330,20 +315,10 @@
 			groupBox2.TabStop = false;
 			groupBox2.Text = "Khóa công khai người khác";
 			// 
-			// btn_mahoacuanguoikhac
-			// 
-			btn_mahoacuanguoikhac.Location = new Point(312, 381);
-			btn_mahoacuanguoikhac.Name = "btn_mahoacuanguoikhac";
-			btn_mahoacuanguoikhac.Size = new Size(89, 71);
-			btn_mahoacuanguoikhac.TabIndex = 28;
-			btn_mahoacuanguoikhac.Text = "Mã hóa";
-			btn_mahoacuanguoikhac.UseVisualStyleBackColor = true;
-			btn_mahoacuanguoikhac.Click += btn_mahoacuanguoikhac_Click;
-			// 
 			// label11
 			// 
 			label11.AutoSize = true;
-			label11.Location = new Point(682, 358);
+			label11.Location = new Point(536, 367);
 			label11.Name = "label11";
 			label11.Size = new Size(59, 20);
 			label11.TabIndex = 30;
@@ -351,7 +326,7 @@
 			// 
 			// txt_banmanguoikhac
 			// 
-			txt_banmanguoikhac.Location = new Point(684, 379);
+			txt_banmanguoikhac.Location = new Point(538, 388);
 			txt_banmanguoikhac.Multiline = true;
 			txt_banmanguoikhac.Name = "txt_banmanguoikhac";
 			txt_banmanguoikhac.Size = new Size(174, 71);
@@ -360,7 +335,7 @@
 			// label12
 			// 
 			label12.AutoSize = true;
-			label12.Location = new Point(426, 358);
+			label12.Location = new Point(314, 367);
 			label12.Name = "label12";
 			label12.Size = new Size(52, 20);
 			label12.TabIndex = 32;
@@ -368,7 +343,7 @@
 			// 
 			// txt_banrocuaminh
 			// 
-			txt_banrocuaminh.Location = new Point(426, 381);
+			txt_banrocuaminh.Location = new Point(314, 390);
 			txt_banrocuaminh.Multiline = true;
 			txt_banrocuaminh.Name = "txt_banrocuaminh";
 			txt_banrocuaminh.Size = new Size(174, 69);
@@ -388,17 +363,56 @@
 			// 
 			label14.AutoSize = true;
 			label14.Font = new Font("Segoe UI", 14F);
-			label14.Location = new Point(625, 397);
+			label14.Location = new Point(494, 405);
 			label14.Name = "label14";
 			label14.Size = new Size(38, 32);
 			label14.TabIndex = 34;
 			label14.Text = "⮕";
+			// 
+			// txt_banro
+			// 
+			txt_banro.Location = new Point(286, 98);
+			txt_banro.Multiline = true;
+			txt_banro.Name = "txt_banro";
+			txt_banro.Size = new Size(274, 69);
+			txt_banro.TabIndex = 37;
+			// 
+			// txt_banma
+			// 
+			txt_banma.Location = new Point(286, 229);
+			txt_banma.Multiline = true;
+			txt_banma.Name = "txt_banma";
+			txt_banma.Size = new Size(274, 69);
+			txt_banma.TabIndex = 38;
+			// 
+			// btn_lamtrongonguoikhac
+			// 
+			btn_lamtrongonguoikhac.Location = new Point(732, 367);
+			btn_lamtrongonguoikhac.Name = "btn_lamtrongonguoikhac";
+			btn_lamtrongonguoikhac.Size = new Size(105, 37);
+			btn_lamtrongonguoikhac.TabIndex = 39;
+			btn_lamtrongonguoikhac.Text = "Làm trống ô";
+			btn_lamtrongonguoikhac.UseVisualStyleBackColor = true;
+			btn_lamtrongonguoikhac.Click += btn_lamtrongonguoikhac_Click;
+			// 
+			// btn_mahoacuanguoikhac
+			// 
+			btn_mahoacuanguoikhac.Location = new Point(732, 410);
+			btn_mahoacuanguoikhac.Name = "btn_mahoacuanguoikhac";
+			btn_mahoacuanguoikhac.Size = new Size(105, 49);
+			btn_mahoacuanguoikhac.TabIndex = 28;
+			btn_mahoacuanguoikhac.Text = "Mã hóa";
+			btn_mahoacuanguoikhac.UseVisualStyleBackColor = true;
+			btn_mahoacuanguoikhac.Click += btn_mahoacuanguoikhac_Click;
 			// 
 			// Form1
 			// 
 			AutoScaleDimensions = new SizeF(8F, 20F);
 			AutoScaleMode = AutoScaleMode.Font;
 			ClientSize = new Size(872, 479);
+			Controls.Add(btn_lamtrongonguoikhac);
+			Controls.Add(txt_banma);
+			Controls.Add(txt_banro);
 			Controls.Add(label14);
 			Controls.Add(label13);
 			Controls.Add(label12);
@@ -414,8 +428,6 @@
 			Controls.Add(btn_mahoa);
 			Controls.Add(label7);
 			Controls.Add(label6);
-			Controls.Add(txt_banma);
-			Controls.Add(txt_banro);
 			Controls.Add(txt_d);
 			Controls.Add(txt_e);
 			Controls.Add(txt_n);
@@ -449,8 +461,6 @@
 		private TextBox txt_n;
 		private TextBox txt_e;
 		private TextBox txt_d;
-		private TextBox txt_banro;
-		private TextBox txt_banma;
 		private Label label6;
 		private Label label7;
 		private Button btn_taokhoa;
@@ -468,12 +478,15 @@
 		private Label label10;
 		private Panel panel1;
 		private GroupBox groupBox2;
-		private Button btn_mahoacuanguoikhac;
 		private Label label11;
 		private TextBox txt_banmanguoikhac;
 		private Label label12;
 		private TextBox txt_banrocuaminh;
 		private Label label13;
 		private Label label14;
+		private TextBox txt_banro;
+		private TextBox txt_banma;
+		private Button btn_lamtrongonguoikhac;
+		private Button btn_mahoacuanguoikhac;
 	}
 }

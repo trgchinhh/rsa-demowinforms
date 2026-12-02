@@ -123,13 +123,13 @@ namespace TuVietRSACoBan
 		}
 
 		private void btn_lamtrongo_Click(object sender, EventArgs e) {
-			this.txt_p.Text = "";
-			this.txt_q.Text = "";
-			this.txt_n.Text = "";
-			this.txt_e.Text = "";
-			this.txt_d.Text = "";
-			this.txt_banro.Text = "";
-			this.txt_banma.Text = "";
+			txt_p.Text = "";
+			txt_q.Text = "";
+			txt_n.Text = "";
+			txt_e.Text = "";
+			txt_d.Text = "";
+			txt_banro.Text = "";
+			txt_banma.Text = "";
 		}
 
 		private void btn_xemkhoa_Click(object sender, EventArgs e) {
@@ -183,7 +183,7 @@ namespace TuVietRSACoBan
 				);
 				return;
 			}
-			if (!BigInteger.TryParse(txt_enk.Text, out BigInteger Enk) 
+			if (!BigInteger.TryParse(txt_enk.Text, out BigInteger Enk)
 				|| !BigInteger.TryParse(txt_nnk.Text, out BigInteger Nnk)) {
 				MessageBox.Show(
 					"E và N phải là số nguyên",
@@ -212,6 +212,13 @@ namespace TuVietRSACoBan
 				return;
 			}
 			txt_banmanguoikhac.Text = rsa.MaHoaCuaNguoiKhac(txt_banrocuaminh.Text, Enk, Nnk);
+		}
+
+		private void btn_lamtrongonguoikhac_Click(object sender, EventArgs e) {
+			txt_enk.Text = "";
+			txt_nnk.Text = "";
+			txt_banmanguoikhac.Text = "";
+			txt_banrocuaminh.Text = "";
 		}
 	}
 }
