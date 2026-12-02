@@ -51,7 +51,7 @@ namespace TuVietRSACoBan {
 				if (!BigInteger.TryParse(danhsachtach[i], out s)) {
 					return false;
 				}
-				if(LuyThua(s, this.E, this.N) != banro[i]) {
+				if(LuyThua(s, e, n) != banro[i]) {
 					return false;
 				}
 			}
@@ -154,7 +154,7 @@ namespace TuVietRSACoBan {
 			this.Q = q;
 			this.N = p * q;
 			this.Phi = (p - 1) * (q - 1);
-			this.E = 2;
+			this.E = 65537;
 			while(GCD(this.E, this.Phi) != 1) {
 				this.E++;
 			}

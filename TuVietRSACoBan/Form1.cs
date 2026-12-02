@@ -27,7 +27,7 @@ namespace TuVietRSACoBan
 				);
 				return;
 			}
-			if (!int.TryParse(txt_p.Text, out int P) || !int.TryParse(txt_q.Text, out int Q)) {
+			if (!BigInteger.TryParse(txt_p.Text, out BigInteger P) || !BigInteger.TryParse(txt_q.Text, out BigInteger Q)) {
 				MessageBox.Show(
 					"Vui lòng nhập P và Q là số nguyên tố",
 					"Thông báo",
@@ -58,6 +58,7 @@ namespace TuVietRSACoBan
 			txt_e.Text = rsa.E.ToString();
 			txt_d.Text = rsa.D.ToString();
 			this.dataokhoa = true;
+			txt_chukycuaban.Text = "";
 			MessageBox.Show(
 				$"Đã tạo xong cặp khóa\n  - Công khai: ({rsa.E} , {rsa.N})\n  - Bí mật: ({rsa.D} , {rsa.N})",
 				"Thông báo",
@@ -130,6 +131,8 @@ namespace TuVietRSACoBan
 			txt_d.Text = "";
 			txt_banro.Text = "";
 			txt_banma.Text = "";
+			txt_chukynguoigui.Text = "";
+			txt_chukycuaban.Text = "";
 		}
 
 		private void btn_xemkhoa_Click(object sender, EventArgs e) {
@@ -165,6 +168,7 @@ namespace TuVietRSACoBan
 			txt_e.Text = rsa.E.ToString();
 			txt_d.Text = rsa.D.ToString();
 			this.dataokhoa = true;
+			txt_chukycuaban.Text = "";
 			MessageBox.Show(
 				$"Đã tạo xong cặp khóa\n  - Công khai: ({rsa.E} , {rsa.N})\n  - Bí mật: ({rsa.D} , {rsa.N})",
 				"Thông báo",
