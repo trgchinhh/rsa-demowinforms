@@ -1,0 +1,174 @@
+namespace TuVietRSACoBan
+{
+	public partial class Form1 : Form {
+		RSA rsa = new RSA();
+		bool dataokhoa = false;
+
+		public Form1() {
+			InitializeComponent();
+		}
+
+		private bool Kiemtranhapdupvaq() {
+			if (txt_p.Text == "" || txt_q.Text == "") {
+				return false;
+			}
+			return true;
+		}
+
+		private void btn_taokhoa_Click(object sender, EventArgs e) {
+			if (!Kiemtranhapdupvaq()) {
+				MessageBox.Show(
+					"Vui lòng nhập đủ P và Q để tạo khóa",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Warning
+				);
+				return;
+			}
+			if (!int.TryParse(txt_p.Text, out int P) || !int.TryParse(txt_q.Text, out int Q)) {
+				MessageBox.Show(
+					"Vui lòng nhập P và Q là số nguyên tố",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Warning
+				);
+				return;
+			}
+			if (!rsa.KtraSNT_MillerRabin(P) || !rsa.KtraSNT_MillerRabin(Q)) {
+				MessageBox.Show(
+					"Vui lòng nhập P và Q là số nguyên tố",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Warning
+				);
+				return;
+			}
+			if (!rsa.TaoKhoa(P, Q)) {
+				MessageBox.Show(
+					"P và Q phải là 2 số nguyên tố khác nhau",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Warning
+				);
+				return;
+			}
+			txt_n.Text = rsa.N.ToString();
+			txt_e.Text = rsa.E.ToString();
+			txt_d.Text = rsa.D.ToString();
+			this.dataokhoa = true;
+			MessageBox.Show(
+				$"Đã tạo xong cặp khóa\n  - Công khai: ({rsa.E} , {rsa.N})\n  - Bí mật: ({rsa.D} , {rsa.N})",
+				"Thông báo",
+				MessageBoxButtons.OK,
+				MessageBoxIcon.Information
+			);
+		}
+
+		private void btn_mahoa_Click(object sender, EventArgs e) {
+			if (txt_banro.Text == "") {
+				MessageBox.Show(
+					"Vui lòng nhập bản rõ trước khi mã hóa",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Warning
+				);
+				return;
+			}
+			if (!dataokhoa) {
+				MessageBox.Show(
+					"Chưa có khóa. Vui lòng tạo khóa trước khi mã hóa",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Warning
+				);
+				return;
+			}
+			txt_banma.Text = rsa.MaHoa(txt_banro.Text);
+		}
+
+		private void btn_giaima_Click(object sender, EventArgs e) {
+			if (txt_banma.Text == "") {
+				MessageBox.Show(
+					"Vui lòng nhập bản mã trước khi giải mã",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Warning
+				);
+				return;
+			}
+			if (!dataokhoa) {
+				MessageBox.Show(
+					"Chưa có khóa. Vui lòng tạo khóa trước khi mã hóa",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Warning
+				);
+				return;
+			}
+			txt_banro.Text = rsa.GiaiMa(txt_banma.Text);
+		}
+
+		private void btn_thoat_Click(object sender, EventArgs e) {
+			DialogResult luachon = MessageBox.Show(
+				"Bạn có chắc muốn thoát chương trình",
+				"Thông báo",
+				MessageBoxButtons.YesNo,
+				MessageBoxIcon.Question
+			);
+			if (luachon == DialogResult.Yes) {
+				this.Close();
+			}
+		}
+
+		private void btn_lamtrongo_Click(object sender, EventArgs e) {
+			this.txt_p.Text = "";
+			this.txt_q.Text = "";
+			this.txt_n.Text = "";
+			this.txt_e.Text = "";
+			this.txt_d.Text = "";
+			this.txt_banro.Text = "";
+			this.txt_banma.Text = "";
+		}
+
+		private void btn_xemkhoa_Click(object sender, EventArgs e) {
+			if (!dataokhoa) {
+				MessageBox.Show(
+					"Chưa có khóa. Vui lòng tạo khóa trước",
+					"Thông báo",
+					MessageBoxButtons.OK,
+					MessageBoxIcon.Warning
+				);
+				return;
+			}
+			MessageBox.Show(
+				$"CẶP KHÓA HIỆN TẠI\n" +
+				$"\n  - Công khai: ({rsa.E} , {rsa.N})" +
+				$"\n  - Bí mật: ({rsa.D} , {rsa.N})" +
+				$"\n  - P: {rsa.P}" +
+				$"\n  - Q: {rsa.Q}" +
+				$"\n  - N: {rsa.N}" +
+				$"\n  - E: {rsa.E}" +
+				$"\n  - D: {rsa.D}",
+				"Thông báo",
+				MessageBoxButtons.OK,
+				MessageBoxIcon.Information
+			);
+		}
+
+		private void btn_taokhoangaunhien_Click(object sender, EventArgs e) {
+			rsa.TaoKhoaNgauNhien();
+			txt_p.Text = rsa.P.ToString();
+			txt_q.Text = rsa.Q.ToString();
+			txt_n.Text = rsa.N.ToString();
+			txt_e.Text = rsa.E.ToString();
+			txt_d.Text = rsa.D.ToString();
+			this.dataokhoa = true;
+			MessageBox.Show(
+				$"Đã tạo xong cặp khóa\n  - Công khai: ({rsa.E} , {rsa.N})\n  - Bí mật: ({rsa.D} , {rsa.N})",
+				"Thông báo",
+				MessageBoxButtons.OK,
+				MessageBoxIcon.Information
+			);
+		}
+	}
+}
