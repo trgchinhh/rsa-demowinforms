@@ -47,6 +47,7 @@
 			btn_xemkhoa = new Button();
 			btn_lamtrongo = new Button();
 			groupBox1 = new GroupBox();
+			btn_thoat = new Button();
 			btn_xacminhchuky = new Button();
 			btn_taokhoangaunhien = new Button();
 			btn_ky = new Button();
@@ -70,7 +71,6 @@
 			label15 = new Label();
 			label16 = new Label();
 			txt_chukynguoigui = new TextBox();
-			btn_thoat = new Button();
 			groupBox1.SuspendLayout();
 			groupBox2.SuspendLayout();
 			SuspendLayout();
@@ -178,9 +178,12 @@
 			// 
 			// btn_taokhoa
 			// 
+			btn_taokhoa.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
+			btn_taokhoa.FlatAppearance.BorderSize = 2;
+			btn_taokhoa.FlatStyle = FlatStyle.Flat;
 			btn_taokhoa.Location = new Point(22, 26);
 			btn_taokhoa.Name = "btn_taokhoa";
-			btn_taokhoa.Size = new Size(105, 30);
+			btn_taokhoa.Size = new Size(140, 30);
 			btn_taokhoa.TabIndex = 14;
 			btn_taokhoa.Text = "Tạo khóa";
 			btn_taokhoa.UseVisualStyleBackColor = true;
@@ -188,6 +191,9 @@
 			// 
 			// btn_mahoa
 			// 
+			btn_mahoa.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
+			btn_mahoa.FlatAppearance.BorderSize = 2;
+			btn_mahoa.FlatStyle = FlatStyle.Flat;
 			btn_mahoa.Location = new Point(589, 105);
 			btn_mahoa.Name = "btn_mahoa";
 			btn_mahoa.Size = new Size(89, 66);
@@ -198,6 +204,9 @@
 			// 
 			// btn_giaima
 			// 
+			btn_giaima.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
+			btn_giaima.FlatAppearance.BorderSize = 2;
+			btn_giaima.FlatStyle = FlatStyle.Flat;
 			btn_giaima.Location = new Point(589, 229);
 			btn_giaima.Name = "btn_giaima";
 			btn_giaima.Size = new Size(89, 69);
@@ -218,9 +227,12 @@
 			// 
 			// btn_xemkhoa
 			// 
+			btn_xemkhoa.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
+			btn_xemkhoa.FlatAppearance.BorderSize = 2;
+			btn_xemkhoa.FlatStyle = FlatStyle.Flat;
 			btn_xemkhoa.Location = new Point(22, 114);
 			btn_xemkhoa.Name = "btn_xemkhoa";
-			btn_xemkhoa.Size = new Size(105, 30);
+			btn_xemkhoa.Size = new Size(140, 30);
 			btn_xemkhoa.TabIndex = 19;
 			btn_xemkhoa.Text = "Xem khóa";
 			btn_xemkhoa.UseVisualStyleBackColor = true;
@@ -228,9 +240,12 @@
 			// 
 			// btn_lamtrongo
 			// 
+			btn_lamtrongo.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
+			btn_lamtrongo.FlatAppearance.BorderSize = 2;
+			btn_lamtrongo.FlatStyle = FlatStyle.Flat;
 			btn_lamtrongo.Location = new Point(22, 158);
 			btn_lamtrongo.Name = "btn_lamtrongo";
-			btn_lamtrongo.Size = new Size(105, 30);
+			btn_lamtrongo.Size = new Size(140, 30);
 			btn_lamtrongo.TabIndex = 20;
 			btn_lamtrongo.Text = "Làm trống ô";
 			btn_lamtrongo.UseVisualStyleBackColor = true;
@@ -246,16 +261,32 @@
 			groupBox1.Controls.Add(btn_taokhoa);
 			groupBox1.Location = new Point(710, 55);
 			groupBox1.Name = "groupBox1";
-			groupBox1.Size = new Size(148, 294);
+			groupBox1.Size = new Size(181, 294);
 			groupBox1.TabIndex = 21;
 			groupBox1.TabStop = false;
 			groupBox1.Text = "Các nút chức năng";
 			// 
+			// btn_thoat
+			// 
+			btn_thoat.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
+			btn_thoat.FlatAppearance.BorderSize = 2;
+			btn_thoat.FlatStyle = FlatStyle.Flat;
+			btn_thoat.Location = new Point(22, 246);
+			btn_thoat.Name = "btn_thoat";
+			btn_thoat.Size = new Size(140, 30);
+			btn_thoat.TabIndex = 45;
+			btn_thoat.Text = "Thoát";
+			btn_thoat.UseVisualStyleBackColor = true;
+			btn_thoat.Click += btn_thoat_Click;
+			// 
 			// btn_xacminhchuky
 			// 
+			btn_xacminhchuky.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
+			btn_xacminhchuky.FlatAppearance.BorderSize = 2;
+			btn_xacminhchuky.FlatStyle = FlatStyle.Flat;
 			btn_xacminhchuky.Location = new Point(22, 202);
 			btn_xacminhchuky.Name = "btn_xacminhchuky";
-			btn_xacminhchuky.Size = new Size(105, 30);
+			btn_xacminhchuky.Size = new Size(140, 30);
 			btn_xacminhchuky.TabIndex = 44;
 			btn_xacminhchuky.Text = "Xác minh";
 			btn_xacminhchuky.UseVisualStyleBackColor = true;
@@ -263,9 +294,12 @@
 			// 
 			// btn_taokhoangaunhien
 			// 
+			btn_taokhoangaunhien.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
+			btn_taokhoangaunhien.FlatAppearance.BorderSize = 2;
+			btn_taokhoangaunhien.FlatStyle = FlatStyle.Flat;
 			btn_taokhoangaunhien.Location = new Point(22, 70);
 			btn_taokhoangaunhien.Name = "btn_taokhoangaunhien";
-			btn_taokhoangaunhien.Size = new Size(105, 30);
+			btn_taokhoangaunhien.Size = new Size(140, 30);
 			btn_taokhoangaunhien.TabIndex = 21;
 			btn_taokhoangaunhien.Text = "Ngẫu nhiên";
 			btn_taokhoangaunhien.UseVisualStyleBackColor = true;
@@ -273,9 +307,12 @@
 			// 
 			// btn_ky
 			// 
+			btn_ky.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
+			btn_ky.FlatAppearance.BorderSize = 2;
+			btn_ky.FlatStyle = FlatStyle.Flat;
 			btn_ky.Location = new Point(732, 529);
 			btn_ky.Name = "btn_ky";
-			btn_ky.Size = new Size(105, 27);
+			btn_ky.Size = new Size(140, 35);
 			btn_ky.TabIndex = 22;
 			btn_ky.Text = "Ký";
 			btn_ky.UseVisualStyleBackColor = true;
@@ -315,10 +352,10 @@
 			// 
 			// panel1
 			// 
-			panel1.BackColor = SystemColors.ControlDark;
-			panel1.Location = new Point(1, 374);
+			panel1.BackColor = Color.FromArgb(31, 31, 31);
+			panel1.Location = new Point(3, 375);
 			panel1.Name = "panel1";
-			panel1.Size = new Size(875, 10);
+			panel1.Size = new Size(905, 5);
 			panel1.TabIndex = 26;
 			// 
 			// groupBox2
@@ -404,9 +441,12 @@
 			// 
 			// btn_lamtrongonguoikhac
 			// 
-			btn_lamtrongonguoikhac.Location = new Point(732, 423);
+			btn_lamtrongonguoikhac.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
+			btn_lamtrongonguoikhac.FlatAppearance.BorderSize = 2;
+			btn_lamtrongonguoikhac.FlatStyle = FlatStyle.Flat;
+			btn_lamtrongonguoikhac.Location = new Point(732, 415);
 			btn_lamtrongonguoikhac.Name = "btn_lamtrongonguoikhac";
-			btn_lamtrongonguoikhac.Size = new Size(105, 37);
+			btn_lamtrongonguoikhac.Size = new Size(140, 37);
 			btn_lamtrongonguoikhac.TabIndex = 39;
 			btn_lamtrongonguoikhac.Text = "Làm trống ô";
 			btn_lamtrongonguoikhac.UseVisualStyleBackColor = true;
@@ -414,9 +454,12 @@
 			// 
 			// btn_mahoacuanguoikhac
 			// 
+			btn_mahoacuanguoikhac.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
+			btn_mahoacuanguoikhac.FlatAppearance.BorderSize = 2;
+			btn_mahoacuanguoikhac.FlatStyle = FlatStyle.Flat;
 			btn_mahoacuanguoikhac.Location = new Point(732, 466);
 			btn_mahoacuanguoikhac.Name = "btn_mahoacuanguoikhac";
-			btn_mahoacuanguoikhac.Size = new Size(105, 49);
+			btn_mahoacuanguoikhac.Size = new Size(140, 49);
 			btn_mahoacuanguoikhac.TabIndex = 28;
 			btn_mahoacuanguoikhac.Text = "Mã hóa";
 			btn_mahoacuanguoikhac.UseVisualStyleBackColor = true;
@@ -455,21 +498,12 @@
 			txt_chukynguoigui.Size = new Size(506, 27);
 			txt_chukynguoigui.TabIndex = 43;
 			// 
-			// btn_thoat
-			// 
-			btn_thoat.Location = new Point(22, 246);
-			btn_thoat.Name = "btn_thoat";
-			btn_thoat.Size = new Size(105, 30);
-			btn_thoat.TabIndex = 45;
-			btn_thoat.Text = "Thoát";
-			btn_thoat.UseVisualStyleBackColor = true;
-			btn_thoat.Click += btn_thoat_Click;
-			// 
 			// Form1
 			// 
 			AutoScaleDimensions = new SizeF(8F, 20F);
 			AutoScaleMode = AutoScaleMode.Font;
-			ClientSize = new Size(872, 576);
+			CancelButton = btn_thoat;
+			ClientSize = new Size(903, 576);
 			Controls.Add(btn_ky);
 			Controls.Add(txt_chukynguoigui);
 			Controls.Add(label16);
@@ -508,6 +542,7 @@
 			Icon = (Icon)resources.GetObject("$this.Icon");
 			Name = "Form1";
 			Text = "Mã hóa RSA [v0.01]";
+			Load += Form1_Load;
 			groupBox1.ResumeLayout(false);
 			groupBox2.ResumeLayout(false);
 			groupBox2.PerformLayout();

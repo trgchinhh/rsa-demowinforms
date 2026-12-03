@@ -9,6 +9,7 @@ namespace TuVietRSACoBan
 
 		public Form1() {
 			InitializeComponent();
+			btn_xemkhoa.Enabled = false;
 		}
 
 		private bool Kiemtranhapdupvaq() {
@@ -66,6 +67,7 @@ namespace TuVietRSACoBan
 				MessageBoxButtons.OK,
 				MessageBoxIcon.Information
 			);
+			btn_xemkhoa.Enabled = true;
 		}
 
 		private void btn_mahoa_Click(object sender, EventArgs e) {
@@ -113,15 +115,16 @@ namespace TuVietRSACoBan
 		}
 
 		private void btn_thoat_Click(object sender, EventArgs e) {
-			DialogResult luachon = MessageBox.Show(
-				"Bạn có chắc muốn thoát chương trình",
-				"Thông báo",
-				MessageBoxButtons.YesNo,
-				MessageBoxIcon.Question
-			);
-			if (luachon == DialogResult.Yes) {
-				this.Close();
-			}
+			//DialogResult luachon = MessageBox.Show(
+			//	"Bạn có chắc muốn thoát chương trình",
+			//	"Thông báo",
+			//	MessageBoxButtons.YesNo,
+			//	MessageBoxIcon.Question
+			//);
+			//if (luachon == DialogResult.Yes) {
+			//	this.Close();
+			//}
+			this.Close();
 		}
 
 		private void btn_lamtrongo_Click(object sender, EventArgs e) {
@@ -146,19 +149,21 @@ namespace TuVietRSACoBan
 				);
 				return;
 			}
-			MessageBox.Show(
-				$"CẶP KHÓA HIỆN TẠI\n" +
-				$"\n  - Công khai: ({rsa.E} , {rsa.N})" +
-				$"\n  - Bí mật: ({rsa.D} , {rsa.N})" +
-				$"\n  - P: {rsa.P}" +
-				$"\n  - Q: {rsa.Q}" +
-				$"\n  - N: {rsa.N}" +
-				$"\n  - E: {rsa.E}" +
-				$"\n  - D: {rsa.D}",
-				"Thông báo",
-				MessageBoxButtons.OK,
-				MessageBoxIcon.Information
-			);
+			//MessageBox.Show(
+			//	$"CẶP KHÓA HIỆN TẠI\n" +
+			//	$"\n  - Công khai: ({rsa.E} , {rsa.N})" +
+			//	$"\n  - Bí mật: ({rsa.D} , {rsa.N})" +
+			//	$"\n  - P: {rsa.P}" +
+			//	$"\n  - Q: {rsa.Q}" +
+			//	$"\n  - N: {rsa.N}" +
+			//	$"\n  - E: {rsa.E}" +
+			//	$"\n  - D: {rsa.D}",
+			//	"Thông báo",
+			//	MessageBoxButtons.OK,
+			//	MessageBoxIcon.Information
+			//);
+			FormXemKhoa formxemkhoa = new FormXemKhoa(rsa);
+			formxemkhoa.ShowDialog();
 		}
 
 		private void btn_taokhoangaunhien_Click(object sender, EventArgs e) {
@@ -170,6 +175,7 @@ namespace TuVietRSACoBan
 			txt_d.Text = rsa.D.ToString();
 			this.dataokhoa = true;
 			txt_chukycuaban.Text = "";
+			btn_xemkhoa.Enabled = true;
 			MessageBox.Show(
 				$"Đã tạo xong cặp khóa\n  - Công khai: ({rsa.E} , {rsa.N})\n  - Bí mật: ({rsa.D} , {rsa.N})",
 				"Thông báo",
@@ -293,7 +299,8 @@ namespace TuVietRSACoBan
 					MessageBoxButtons.OK,
 					MessageBoxIcon.Information
 				);
-			} else {
+			}
+			else {
 				MessageBox.Show(
 					"Chữ ký không hợp lệ",
 					"Thông báo",
@@ -301,6 +308,10 @@ namespace TuVietRSACoBan
 					MessageBoxIcon.Warning
 				);
 			}
+		}
+
+		private void Form1_Load(object sender, EventArgs e) {
+
 		}
 	}
 }
