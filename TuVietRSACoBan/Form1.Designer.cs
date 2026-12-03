@@ -49,7 +49,6 @@
 			btn_thoat = new Button();
 			btn_xacminhchuky = new Button();
 			btn_taokhoangaunhien = new Button();
-			btn_ky = new Button();
 			txt_nnk = new TextBox();
 			txt_enk = new TextBox();
 			label9 = new Label();
@@ -71,6 +70,7 @@
 			label16 = new Label();
 			txt_chukynguoigui = new TextBox();
 			label8 = new Label();
+			btn_ky = new Button();
 			groupBox1.SuspendLayout();
 			groupBox2.SuspendLayout();
 			SuspendLayout();
@@ -178,7 +178,7 @@
 			// 
 			// btn_taokhoa
 			// 
-			btn_taokhoa.BackColor = Color.FromArgb(128, 255, 128);
+			btn_taokhoa.BackColor = Color.White;
 			btn_taokhoa.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_taokhoa.FlatAppearance.BorderSize = 2;
 			btn_taokhoa.FlatStyle = FlatStyle.Flat;
@@ -196,7 +196,7 @@
 			// 
 			// btn_mahoa
 			// 
-			btn_mahoa.BackColor = Color.FromArgb(255, 255, 128);
+			btn_mahoa.BackColor = Color.White;
 			btn_mahoa.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_mahoa.FlatAppearance.BorderSize = 2;
 			btn_mahoa.FlatStyle = FlatStyle.Flat;
@@ -215,7 +215,7 @@
 			// 
 			// btn_giaima
 			// 
-			btn_giaima.BackColor = Color.FromArgb(255, 255, 128);
+			btn_giaima.BackColor = Color.White;
 			btn_giaima.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_giaima.FlatAppearance.BorderSize = 2;
 			btn_giaima.FlatStyle = FlatStyle.Flat;
@@ -233,7 +233,7 @@
 			// 
 			// btn_xemkhoa
 			// 
-			btn_xemkhoa.BackColor = Color.FromArgb(255, 255, 128);
+			btn_xemkhoa.BackColor = Color.White;
 			btn_xemkhoa.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_xemkhoa.FlatAppearance.BorderSize = 2;
 			btn_xemkhoa.FlatStyle = FlatStyle.Flat;
@@ -251,7 +251,7 @@
 			// 
 			// btn_lamtrongo
 			// 
-			btn_lamtrongo.BackColor = Color.FromArgb(224, 224, 224);
+			btn_lamtrongo.BackColor = Color.White;
 			btn_lamtrongo.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_lamtrongo.FlatAppearance.BorderSize = 2;
 			btn_lamtrongo.FlatStyle = FlatStyle.Flat;
@@ -284,7 +284,7 @@
 			// 
 			// btn_thoat
 			// 
-			btn_thoat.BackColor = Color.FromArgb(255, 128, 128);
+			btn_thoat.BackColor = Color.White;
 			btn_thoat.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_thoat.FlatAppearance.BorderSize = 2;
 			btn_thoat.FlatStyle = FlatStyle.Flat;
@@ -302,7 +302,7 @@
 			// 
 			// btn_xacminhchuky
 			// 
-			btn_xacminhchuky.BackColor = Color.FromArgb(128, 255, 128);
+			btn_xacminhchuky.BackColor = Color.White;
 			btn_xacminhchuky.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_xacminhchuky.FlatAppearance.BorderSize = 2;
 			btn_xacminhchuky.FlatStyle = FlatStyle.Flat;
@@ -320,7 +320,7 @@
 			// 
 			// btn_taokhoangaunhien
 			// 
-			btn_taokhoangaunhien.BackColor = Color.FromArgb(128, 255, 255);
+			btn_taokhoangaunhien.BackColor = Color.White;
 			btn_taokhoangaunhien.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_taokhoangaunhien.FlatAppearance.BorderSize = 2;
 			btn_taokhoangaunhien.FlatStyle = FlatStyle.Flat;
@@ -335,24 +335,6 @@
 			btn_taokhoangaunhien.TextImageRelation = TextImageRelation.ImageBeforeText;
 			btn_taokhoangaunhien.UseVisualStyleBackColor = false;
 			btn_taokhoangaunhien.Click += btn_taokhoangaunhien_Click;
-			// 
-			// btn_ky
-			// 
-			btn_ky.BackColor = Color.FromArgb(255, 128, 0);
-			btn_ky.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
-			btn_ky.FlatAppearance.BorderSize = 2;
-			btn_ky.FlatStyle = FlatStyle.Flat;
-			btn_ky.Image = Properties.Resources.icon_ky;
-			btn_ky.ImageAlign = ContentAlignment.TopLeft;
-			btn_ky.Location = new Point(732, 529);
-			btn_ky.Name = "btn_ky";
-			btn_ky.Padding = new Padding(6, 0, 2, 0);
-			btn_ky.Size = new Size(140, 35);
-			btn_ky.TabIndex = 22;
-			btn_ky.Text = "Ký";
-			btn_ky.TextImageRelation = TextImageRelation.ImageBeforeText;
-			btn_ky.UseVisualStyleBackColor = false;
-			btn_ky.Click += btn_ky_Click;
 			// 
 			// txt_nnk
 			// 
@@ -477,7 +459,7 @@
 			// 
 			// btn_lamtrongonguoikhac
 			// 
-			btn_lamtrongonguoikhac.BackColor = Color.FromArgb(224, 224, 224);
+			btn_lamtrongonguoikhac.BackColor = Color.White;
 			btn_lamtrongonguoikhac.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_lamtrongonguoikhac.FlatAppearance.BorderSize = 2;
 			btn_lamtrongonguoikhac.FlatStyle = FlatStyle.Flat;
@@ -495,7 +477,7 @@
 			// 
 			// btn_mahoacuanguoikhac
 			// 
-			btn_mahoacuanguoikhac.BackColor = Color.FromArgb(255, 255, 128);
+			btn_mahoacuanguoikhac.BackColor = Color.White;
 			btn_mahoacuanguoikhac.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_mahoacuanguoikhac.FlatAppearance.BorderSize = 2;
 			btn_mahoacuanguoikhac.FlatStyle = FlatStyle.Flat;
@@ -553,6 +535,24 @@
 			label8.Size = new Size(196, 38);
 			label8.TabIndex = 17;
 			label8.Text = "MÃ HÓA RSA";
+			// 
+			// btn_ky
+			// 
+			btn_ky.BackColor = Color.White;
+			btn_ky.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
+			btn_ky.FlatAppearance.BorderSize = 2;
+			btn_ky.FlatStyle = FlatStyle.Flat;
+			btn_ky.Image = Properties.Resources.icon_ky;
+			btn_ky.ImageAlign = ContentAlignment.TopLeft;
+			btn_ky.Location = new Point(732, 529);
+			btn_ky.Name = "btn_ky";
+			btn_ky.Padding = new Padding(6, 0, 2, 0);
+			btn_ky.Size = new Size(140, 35);
+			btn_ky.TabIndex = 22;
+			btn_ky.Text = "Ký dữ liệu";
+			btn_ky.TextImageRelation = TextImageRelation.ImageBeforeText;
+			btn_ky.UseVisualStyleBackColor = false;
+			btn_ky.Click += btn_ky_Click;
 			// 
 			// Form1
 			// 
@@ -643,7 +643,6 @@
 		private TextBox txt_banma;
 		private Button btn_lamtrongonguoikhac;
 		private Button btn_mahoacuanguoikhac;
-		private Button btn_ky;
 		private TextBox txt_chukycuaban;
 		private Label label15;
 		private Label label16;
@@ -651,5 +650,6 @@
 		private Button btn_xacminhchuky;
 		private Button btn_thoat;
 		private Label label8;
+		private Button btn_ky;
 	}
 }

@@ -63,9 +63,39 @@ namespace TuVietRSACoBan.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap icon_taokhoa {
+        internal static System.Drawing.Bitmap icon_giaima {
             get {
-                object obj = ResourceManager.GetObject("icon_taokhoa", resourceCulture);
+                object obj = ResourceManager.GetObject("icon_giaima", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icon_ky {
+            get {
+                object obj = ResourceManager.GetObject("icon_ky", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icon_lamtrongo {
+            get {
+                object obj = ResourceManager.GetObject("icon_lamtrongo", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icon_lamtrongonguoikhac {
+            get {
+                object obj = ResourceManager.GetObject("icon_lamtrongonguoikhac", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -83,9 +113,9 @@ namespace TuVietRSACoBan.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap icon_giaima {
+        internal static System.Drawing.Bitmap icon_mahoacuanguoikhac {
             get {
-                object obj = ResourceManager.GetObject("icon_giaima", resourceCulture);
+                object obj = ResourceManager.GetObject("icon_mahoacuanguoikhac", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -93,9 +123,9 @@ namespace TuVietRSACoBan.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap icon_xemkhoa {
+        internal static System.Drawing.Bitmap icon_quaylai {
             get {
-                object obj = ResourceManager.GetObject("icon_xemkhoa", resourceCulture);
+                object obj = ResourceManager.GetObject("icon_quaylai", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -103,9 +133,19 @@ namespace TuVietRSACoBan.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap icon_lamtrongo {
+        internal static System.Drawing.Bitmap icon_taokhoa {
             get {
-                object obj = ResourceManager.GetObject("icon_lamtrongo", resourceCulture);
+                object obj = ResourceManager.GetObject("icon_taokhoa", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icon_taokhoangaunhien {
+            get {
+                object obj = ResourceManager.GetObject("icon_taokhoangaunhien", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -133,49 +173,9 @@ namespace TuVietRSACoBan.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap icon_taokhoangaunhien {
+        internal static System.Drawing.Bitmap icon_xemkhoa {
             get {
-                object obj = ResourceManager.GetObject("icon_taokhoangaunhien", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap icon_ky {
-            get {
-                object obj = ResourceManager.GetObject("icon_ky", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap icon_lamtrongonguoikhac {
-            get {
-                object obj = ResourceManager.GetObject("icon_lamtrongonguoikhac", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap icon_mahoacuanguoikhac {
-            get {
-                object obj = ResourceManager.GetObject("icon_mahoacuanguoikhac", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap icon_quaylai {
-            get {
-                object obj = ResourceManager.GetObject("icon_quaylai", resourceCulture);
+                object obj = ResourceManager.GetObject("icon_xemkhoa", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
