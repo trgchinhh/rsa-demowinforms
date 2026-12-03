@@ -115,16 +115,15 @@ namespace TuVietRSACoBan
 		}
 
 		private void btn_thoat_Click(object sender, EventArgs e) {
-			//DialogResult luachon = MessageBox.Show(
-			//	"Bạn có chắc muốn thoát chương trình",
-			//	"Thông báo",
-			//	MessageBoxButtons.YesNo,
-			//	MessageBoxIcon.Question
-			//);
-			//if (luachon == DialogResult.Yes) {
-			//	this.Close();
-			//}
-			this.Close();
+			DialogResult luachon = MessageBox.Show(
+				"Bạn có chắc muốn thoát chương trình",
+				"Thông báo",
+				MessageBoxButtons.YesNo,
+				MessageBoxIcon.Question
+			);
+			if (luachon == DialogResult.Yes) {
+				this.Close();
+			}
 		}
 
 		private void btn_lamtrongo_Click(object sender, EventArgs e) {

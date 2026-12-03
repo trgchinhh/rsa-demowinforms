@@ -139,12 +139,17 @@
 			// 
 			// btn_quaylai
 			// 
+			btn_quaylai.BackColor = Color.FromArgb(255, 128, 128);
+			btn_quaylai.Image = Properties.Resources.icon_quaylai;
+			btn_quaylai.ImageAlign = ContentAlignment.MiddleLeft;
 			btn_quaylai.Location = new Point(384, 400);
 			btn_quaylai.Name = "btn_quaylai";
+			btn_quaylai.Padding = new Padding(6, 0, 2, 0);
 			btn_quaylai.Size = new Size(105, 30);
 			btn_quaylai.TabIndex = 22;
 			btn_quaylai.Text = "Quay lại";
-			btn_quaylai.UseVisualStyleBackColor = true;
+			btn_quaylai.TextImageRelation = TextImageRelation.ImageBeforeText;
+			btn_quaylai.UseVisualStyleBackColor = false;
 			btn_quaylai.Click += btn_quaylai_Click;
 			// 
 			// txt_khoabimat
