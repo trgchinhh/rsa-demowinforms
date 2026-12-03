@@ -27,6 +27,7 @@
 		///  the contents of this method with the code editor.
 		/// </summary>
 		private void InitializeComponent() {
+			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
 			label1 = new Label();
 			label2 = new Label();
 			label3 = new Label();
@@ -43,7 +44,6 @@
 			btn_mahoa = new Button();
 			btn_giaima = new Button();
 			label8 = new Label();
-			btn_thoat = new Button();
 			btn_xemkhoa = new Button();
 			btn_lamtrongo = new Button();
 			groupBox1 = new GroupBox();
@@ -70,6 +70,7 @@
 			label15 = new Label();
 			label16 = new Label();
 			txt_chukynguoigui = new TextBox();
+			btn_thoat = new Button();
 			groupBox1.SuspendLayout();
 			groupBox2.SuspendLayout();
 			SuspendLayout();
@@ -215,17 +216,6 @@
 			label8.TabIndex = 17;
 			label8.Text = "MÃ HÓA RSA";
 			// 
-			// btn_thoat
-			// 
-			btn_thoat.BackColor = Color.FromArgb(255, 128, 128);
-			btn_thoat.Location = new Point(22, 246);
-			btn_thoat.Name = "btn_thoat";
-			btn_thoat.Size = new Size(105, 30);
-			btn_thoat.TabIndex = 18;
-			btn_thoat.Text = "Thoát";
-			btn_thoat.UseVisualStyleBackColor = false;
-			btn_thoat.Click += btn_thoat_Click;
-			// 
 			// btn_xemkhoa
 			// 
 			btn_xemkhoa.Location = new Point(22, 114);
@@ -248,11 +238,11 @@
 			// 
 			// groupBox1
 			// 
+			groupBox1.Controls.Add(btn_thoat);
 			groupBox1.Controls.Add(btn_xacminhchuky);
 			groupBox1.Controls.Add(btn_taokhoangaunhien);
 			groupBox1.Controls.Add(btn_xemkhoa);
 			groupBox1.Controls.Add(btn_lamtrongo);
-			groupBox1.Controls.Add(btn_thoat);
 			groupBox1.Controls.Add(btn_taokhoa);
 			groupBox1.Location = new Point(710, 55);
 			groupBox1.Name = "groupBox1";
@@ -465,6 +455,16 @@
 			txt_chukynguoigui.Size = new Size(506, 27);
 			txt_chukynguoigui.TabIndex = 43;
 			// 
+			// btn_thoat
+			// 
+			btn_thoat.Location = new Point(22, 246);
+			btn_thoat.Name = "btn_thoat";
+			btn_thoat.Size = new Size(105, 30);
+			btn_thoat.TabIndex = 45;
+			btn_thoat.Text = "Thoát";
+			btn_thoat.UseVisualStyleBackColor = true;
+			btn_thoat.Click += btn_thoat_Click;
+			// 
 			// Form1
 			// 
 			AutoScaleDimensions = new SizeF(8F, 20F);
@@ -505,8 +505,9 @@
 			Controls.Add(label1);
 			Controls.Add(groupBox1);
 			Controls.Add(groupBox2);
+			Icon = (Icon)resources.GetObject("$this.Icon");
 			Name = "Form1";
-			Text = "Form1";
+			Text = "Mã hóa RSA [v0.01]";
 			groupBox1.ResumeLayout(false);
 			groupBox2.ResumeLayout(false);
 			groupBox2.PerformLayout();
@@ -532,7 +533,6 @@
 		private Button btn_mahoa;
 		private Button btn_giaima;
 		private Label label8;
-		private Button btn_thoat;
 		private Button btn_xemkhoa;
 		private Button btn_lamtrongo;
 		private GroupBox groupBox1;
@@ -559,5 +559,6 @@
 		private Label label16;
 		private TextBox txt_chukynguoigui;
 		private Button btn_xacminhchuky;
+		private Button btn_thoat;
 	}
 }
