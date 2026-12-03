@@ -178,7 +178,7 @@
 			// 
 			// btn_taokhoa
 			// 
-			btn_taokhoa.BackColor = Color.White;
+			btn_taokhoa.BackColor = SystemColors.Control;
 			btn_taokhoa.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_taokhoa.FlatAppearance.BorderSize = 2;
 			btn_taokhoa.FlatStyle = FlatStyle.Flat;
@@ -196,7 +196,7 @@
 			// 
 			// btn_mahoa
 			// 
-			btn_mahoa.BackColor = Color.White;
+			btn_mahoa.BackColor = SystemColors.Control;
 			btn_mahoa.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_mahoa.FlatAppearance.BorderSize = 2;
 			btn_mahoa.FlatStyle = FlatStyle.Flat;
@@ -215,7 +215,7 @@
 			// 
 			// btn_giaima
 			// 
-			btn_giaima.BackColor = Color.White;
+			btn_giaima.BackColor = SystemColors.Control;
 			btn_giaima.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_giaima.FlatAppearance.BorderSize = 2;
 			btn_giaima.FlatStyle = FlatStyle.Flat;
@@ -233,7 +233,7 @@
 			// 
 			// btn_xemkhoa
 			// 
-			btn_xemkhoa.BackColor = Color.White;
+			btn_xemkhoa.BackColor = SystemColors.Control;
 			btn_xemkhoa.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_xemkhoa.FlatAppearance.BorderSize = 2;
 			btn_xemkhoa.FlatStyle = FlatStyle.Flat;
@@ -251,7 +251,7 @@
 			// 
 			// btn_lamtrongo
 			// 
-			btn_lamtrongo.BackColor = Color.White;
+			btn_lamtrongo.BackColor = SystemColors.Control;
 			btn_lamtrongo.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_lamtrongo.FlatAppearance.BorderSize = 2;
 			btn_lamtrongo.FlatStyle = FlatStyle.Flat;
@@ -284,7 +284,7 @@
 			// 
 			// btn_thoat
 			// 
-			btn_thoat.BackColor = Color.White;
+			btn_thoat.BackColor = SystemColors.Control;
 			btn_thoat.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_thoat.FlatAppearance.BorderSize = 2;
 			btn_thoat.FlatStyle = FlatStyle.Flat;
@@ -302,7 +302,7 @@
 			// 
 			// btn_xacminhchuky
 			// 
-			btn_xacminhchuky.BackColor = Color.White;
+			btn_xacminhchuky.BackColor = SystemColors.Control;
 			btn_xacminhchuky.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_xacminhchuky.FlatAppearance.BorderSize = 2;
 			btn_xacminhchuky.FlatStyle = FlatStyle.Flat;
@@ -320,7 +320,7 @@
 			// 
 			// btn_taokhoangaunhien
 			// 
-			btn_taokhoangaunhien.BackColor = Color.White;
+			btn_taokhoangaunhien.BackColor = SystemColors.Control;
 			btn_taokhoangaunhien.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_taokhoangaunhien.FlatAppearance.BorderSize = 2;
 			btn_taokhoangaunhien.FlatStyle = FlatStyle.Flat;
@@ -459,7 +459,7 @@
 			// 
 			// btn_lamtrongonguoikhac
 			// 
-			btn_lamtrongonguoikhac.BackColor = Color.White;
+			btn_lamtrongonguoikhac.BackColor = SystemColors.Control;
 			btn_lamtrongonguoikhac.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_lamtrongonguoikhac.FlatAppearance.BorderSize = 2;
 			btn_lamtrongonguoikhac.FlatStyle = FlatStyle.Flat;
@@ -477,7 +477,7 @@
 			// 
 			// btn_mahoacuanguoikhac
 			// 
-			btn_mahoacuanguoikhac.BackColor = Color.White;
+			btn_mahoacuanguoikhac.BackColor = SystemColors.Control;
 			btn_mahoacuanguoikhac.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_mahoacuanguoikhac.FlatAppearance.BorderSize = 2;
 			btn_mahoacuanguoikhac.FlatStyle = FlatStyle.Flat;
@@ -538,7 +538,7 @@
 			// 
 			// btn_ky
 			// 
-			btn_ky.BackColor = Color.White;
+			btn_ky.BackColor = SystemColors.Control;
 			btn_ky.FlatAppearance.BorderColor = Color.FromArgb(31, 31, 31);
 			btn_ky.FlatAppearance.BorderSize = 2;
 			btn_ky.FlatStyle = FlatStyle.Flat;
