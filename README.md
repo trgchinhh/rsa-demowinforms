@@ -31,7 +31,7 @@ Chương trình nhỏ dùng Winform dựng UI mô phỏng cách tính và dùng 
 - Mã hóa: C = M^E mod N
 - Giải mã: M = C^D mod N
 
-![demo ảnh](img/demo-rsa-3.png)
+![demo ảnh](img/demo-rsa-4.png)
 
 ## Tác giả
 **Nguyễn Trường Chinh (NTC++)**<br>
