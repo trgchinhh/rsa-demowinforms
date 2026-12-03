@@ -7,7 +7,7 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace TuVietRSACoBan {
-	internal class RSA {
+	public class RSA {
 		public BigInteger P, Q, N, Phi, E, D;
 		public BigInteger Enk, Nnk;
 		private Random random = new Random();
