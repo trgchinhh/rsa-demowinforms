@@ -130,10 +130,10 @@
 			// label8
 			// 
 			label8.AutoSize = true;
-			label8.Font = new Font("Segoe UI", 16F);
-			label8.Location = new Point(140, 18);
+			label8.Font = new Font("Segoe UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+			label8.Location = new Point(169, 18);
 			label8.Name = "label8";
-			label8.Size = new Size(149, 37);
+			label8.Size = new Size(165, 38);
 			label8.TabIndex = 20;
 			label8.Text = "XEM KHÓA";
 			// 
