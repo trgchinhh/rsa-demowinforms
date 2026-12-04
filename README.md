@@ -31,6 +31,28 @@ Chương trình nhỏ dùng Winform dựng UI mô phỏng cách tính và dùng 
 - Mã hóa: C = M^E mod N
 - Giải mã: M = C^D mod N
 
+## Lưu ý 
+- Chương trình này chỉ là mô phỏng cách hoạt động của RSA, không dùng cho thực tế vì N P Q ở đây rất nhỏ so với RSA thực tế dùng khóa rất dài 
+- Chương trình này bị phá bằng đoạn Python nhỏ dưới đây 
+```python
+from sympy import factorint
+
+c = """<Để bản mã>"""
+c = list(map(int, c.split()))
+n = <Điền n>
+e = <Điền n> 
+d = None   
+
+if d is None:
+    f = factorint(n)
+    phi = 1
+    for p, k in f.items():
+        phi *= (p - 1) * p ** (k - 1)
+    d = pow(e, -1, phi)
+
+print("".join(chr(pow(x, d, n)) for x in c))
+```
+
 ![demo ảnh](img/demo-rsa-4.png)
 
 ## Tác giả
