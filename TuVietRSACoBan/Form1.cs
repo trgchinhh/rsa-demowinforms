@@ -1,8 +1,6 @@
 using System.Numerics;
-using Guna.UI2.WinForms;
 
-namespace TuVietRSACoBan
-{
+namespace TuVietRSACoBan {
 	public partial class Form1 : Form {
 		RSA rsa = new RSA();
 		bool dataokhoa = false;
@@ -310,7 +308,12 @@ namespace TuVietRSACoBan
 		}
 
 		private void Form1_Load(object sender, EventArgs e) {
-
+			// MessageBox.Show(
+			// 	"Chào mừng bạn quay trở lại",
+			// 	"Thông báo",
+			// 	MessageBoxButtons.OK,
+			// 	MessageBoxIcon.Information
+			// );
 		}
 	}
 }

@@ -523,14 +523,14 @@
 			// 
 			txt_chukynguoigui.Location = new Point(172, 322);
 			txt_chukynguoigui.Name = "txt_chukynguoigui";
-			txt_chukynguoigui.Size = new Size(506, 27);
+			txt_chukynguoigui.Size = new Size(523, 27);
 			txt_chukynguoigui.TabIndex = 43;
 			// 
 			// label8
 			// 
 			label8.AutoSize = true;
 			label8.Font = new Font("Segoe UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-			label8.Location = new Point(364, 20);
+			label8.Location = new Point(364, 19);
 			label8.Name = "label8";
 			label8.Size = new Size(196, 38);
 			label8.TabIndex = 17;
